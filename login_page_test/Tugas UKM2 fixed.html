@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas UKM</title>
+    <style>
+body {
+        margin: 0;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        height: 100vh;
+        background-image: url(background.jpg);
+        background-size: cover;
+        background-position: center;
+        color: white;
+    }
+    .date {
+        font-family: 'Poppins';
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+    .time {
+        font-weight: 700;
+        font-family: 'Poppins';
+      text-align: center;
+      font-size: 7rem;
+      margin-bottom: 20px;
+    }
+    .box-login {
+      font-family: 'Poppins';
+      background-color: rgba(255, 255, 255, 0.8);
+      padding: 20px;
+      border-radius: 5px;
+      color: black;
+      width: 300px;
+      margin: 0 auto;
+    }  
+</style>
+</head>
+<body>
+    <div class="container">
+        <div class="date">Monday, 08 January 2025</div>
+        <div class="time">08:00</div>
+        <div class="box-login">
+            <h2>Login</h2>
+            <form action="">
+                <label for="text">Masukkan Username</label>
+                <input style="width: 300px;" type="text" required placeholder="Masukkan Username">
+                <br>
+                <label for="password">Masukkan Password</label>
+                <input style="width: 300px;" type="password" required placeholder="Masukkan Password">
+                <div style="padding-top: 10px;">
+                    <button class="reset" type="reset">Reset</button>
+                    <button class="submit" type="submit">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
